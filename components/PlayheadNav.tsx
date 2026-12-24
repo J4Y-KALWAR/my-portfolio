@@ -7,12 +7,11 @@ import { TRACKS } from "@/lib/tracks";
 
 const NAV_ITEMS = [
   { id: "hero", label: "Intro", tc: "00:00" },
-  { id: "showreel", label: "Reel", tc: "00:12" },
-  { id: "about", label: "About", tc: "00:24" },
-  { id: "tracks", label: "Tracks", tc: "00:36" },
-  { id: "work", label: "Work", tc: "00:52" },
-  { id: "process", label: "Process", tc: "01:10" },
-  { id: "contact", label: "Contact", tc: "01:28" },
+  { id: "about", label: "About", tc: "00:18" },
+  { id: "tracks", label: "Tracks", tc: "00:32" },
+  { id: "work", label: "Work", tc: "00:50" },
+  { id: "process", label: "Process", tc: "01:08" },
+  { id: "contact", label: "Contact", tc: "01:26" },
 ];
 
 export function PlayheadNav({ name, email }: { name: string; email: string }) {

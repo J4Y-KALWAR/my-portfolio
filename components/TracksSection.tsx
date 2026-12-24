@@ -43,14 +43,14 @@ function DevTrackDemo() {
 
   return (
     <div className="grid gap-4 sm:grid-cols-2">
-      <pre className="min-h-[220px] overflow-hidden border border-[#3D7BFF]/35 bg-[#070B14] p-4 font-mono-tc text-[11px] leading-relaxed text-[#9EC1FF] sm:text-xs">
+      <pre className="min-h-[190px] overflow-hidden border border-[#3D7BFF]/35 bg-[#070B14] p-4 font-mono-tc text-[11px] leading-relaxed text-[#9EC1FF] sm:text-xs">
         <code>
           {full.slice(0, typed)}
           <span className="inline-block h-3.5 w-1.5 animate-pulse bg-[#3D7BFF] align-middle" />
         </code>
       </pre>
 
-      <div className="flex min-h-[220px] flex-col justify-between border border-white/15 bg-[#121215] p-5">
+      <div className="flex min-h-[190px] flex-col justify-between border border-white/15 bg-[#121215] p-4 sm:p-5">
         <div
           className="transition-all duration-300"
           style={{ opacity: Math.min(1, 0.25 + progress * 0.9) }}
@@ -79,7 +79,7 @@ function EditTrackDemo() {
 
   return (
     <div className="space-y-3">
-      <div className="relative h-[220px] w-full overflow-hidden border border-[#FF4533]/35 bg-[#161618] select-none sm:h-[260px]">
+      <div className="relative h-[190px] w-full overflow-hidden border border-[#FF4533]/35 bg-[#161618] select-none sm:h-[210px]">
         {/* BEFORE: Flat LOG footage */}
         <div
           className="absolute inset-0 flex items-end justify-start p-5"
@@ -156,7 +156,7 @@ function DesignTrackDemo() {
   }, []);
 
   return (
-    <div className="flex flex-col items-center justify-between gap-4 border border-[#C8FF3D]/35 bg-[#0E1108] p-6 sm:h-[260px] sm:flex-row">
+    <div className="flex flex-col items-center justify-between gap-4 border border-[#C8FF3D]/35 bg-[#0E1108] p-5 sm:h-[210px] sm:flex-row">
       <svg
         viewBox="0 0 260 120"
         className="h-32 w-full max-w-[300px]"
@@ -201,21 +201,21 @@ const FUNNEL_STAGES = [
 
 function GrowthTrackDemo() {
   return (
-    <div className="space-y-3 border border-[#A66BFF]/35 bg-[#100B17] p-5 sm:p-6">
+    <div className="space-y-2.5 border border-[#A66BFF]/35 bg-[#100B17] p-4 sm:p-5">
       <div className="flex items-center justify-between font-mono-tc text-[10px] tracking-[0.22em] uppercase">
         <span className="text-[#A66BFF]">Conversion Funnel</span>
         <span className="border border-[#A66BFF]/50 px-2 py-0.5 text-[#F2EFE8]/80">
           Illustrative
         </span>
       </div>
-      <div className="mt-4 space-y-3">
+      <div className="mt-3 space-y-2">
         {FUNNEL_STAGES.map((stage) => (
           <div key={stage.label} className="space-y-1">
             <div className="flex justify-between font-mono-tc text-[11px] text-[#F2EFE8]/85">
               <span>{stage.label}</span>
               <span className="text-[#9E9B93]">{stage.note}</span>
             </div>
-            <div className="h-6 w-full bg-white/5">
+            <div className="h-5 w-full bg-white/5">
               <div
                 className="flex h-full items-center justify-end px-2 font-mono-tc text-[10px] font-semibold text-[#0A0A0B]"
                 style={{
@@ -305,15 +305,15 @@ export function TracksSection() {
     <section
       id="tracks"
       ref={containerRef}
-      className="relative overflow-hidden border-t border-white/10 bg-[#0A0A0B] py-20 md:flex md:min-h-screen md:flex-col md:justify-center md:py-0"
+      className="relative overflow-hidden border-t border-white/10 bg-[#0A0A0B] py-16 md:flex md:h-dvh md:flex-col md:justify-center md:pb-20 md:pt-8"
     >
-      <div className="mb-8 px-5 sm:px-10 md:mb-10">
+      <div className="mb-6 px-5 sm:px-10 md:mb-6">
         <div className="flex flex-wrap items-end justify-between gap-4">
           <div>
             <span className="font-mono-tc text-[11px] tracking-[0.25em] text-[#9E9B93] uppercase">
               Sequence 04 — Four Tracks
             </span>
-            <h2 className="font-display mt-2 text-4xl font-extrabold tracking-tight uppercase sm:text-6xl">
+            <h2 className="font-display mt-1.5 text-3xl font-extrabold tracking-tight uppercase sm:text-5xl">
               Multi-Track Craft
             </h2>
           </div>
@@ -330,10 +330,10 @@ export function TracksSection() {
         {PANELS.map((panel) => (
           <article
             key={panel.id}
-            className="flex w-full flex-col justify-between border border-white/12 bg-[#111114] p-6 sm:p-8 md:w-[76vw] md:max-w-[820px] md:shrink-0"
+            className="flex w-full flex-col justify-between border border-white/12 bg-[#111114] p-5 sm:p-6 md:w-[76vw] md:max-w-[820px] md:shrink-0"
             style={{ borderTop: `4px solid ${panel.color}` }}
           >
-            <div className="mb-6 flex items-baseline justify-between gap-4">
+            <div className="mb-4 flex items-baseline justify-between gap-4">
               <div>
                 <span
                   className="font-mono-tc text-xs font-semibold tracking-[0.25em] uppercase"
@@ -341,10 +341,10 @@ export function TracksSection() {
                 >
                   {panel.channel} • Track
                 </span>
-                <h3 className="font-display mt-2 text-3xl font-bold tracking-tight sm:text-4xl">
+                <h3 className="font-display mt-1 text-2xl font-bold tracking-tight sm:text-3xl">
                   {panel.title}
                 </h3>
-                <p className="mt-2 max-w-lg text-sm text-[#9E9B93]">{panel.desc}</p>
+                <p className="mt-1.5 max-w-lg text-sm text-[#9E9B93]">{panel.desc}</p>
               </div>
             </div>
             {panel.demo}

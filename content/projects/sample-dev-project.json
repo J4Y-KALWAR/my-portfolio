@@ -1,15 +1,15 @@
 {
-  "title": "Sample Dev Project (Placeholder)",
+  "title": "The Legal Hub",
   "track": "dev",
-  "thumbnail": "",
-  "description": "Placeholder entry for a full-stack web application. Edit or delete this project inside /keystatic to publish your own work.",
+  "thumbnail": "/images/projects/sample-dev-project/thumbnail.png",
+  "description": "Nepal's Dedicated Platform for Verified Legal Counsel\nFind, consult, and book verified advocates across Supreme Court, High Courts, and District Courts with transparent fees and dispute escrow protection.",
   "role": "Full Stack Developer",
   "result": "[Add verified outcome here]",
-  "liveUrl": "",
-  "githubUrl": "",
-  "videoUrl": "",
-  "gallery": [],
+  "liveUrl": "https://the-legal-hub.vercel.app/",
+  "gallery": [
+    "/images/projects/gallery/sample-dev-project/gallery/0.png"
+  ],
   "featured": true,
   "year": "2026",
-  "clientLabel": "Placeholder"
+  "clientLabel": "The Legal Hub"
 }

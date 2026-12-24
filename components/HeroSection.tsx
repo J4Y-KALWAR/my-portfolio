@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import dynamic from "next/dynamic";
 import gsap from "gsap";
 import { SplitText } from "gsap/SplitText";
-import { ArrowDownRight, Play } from "lucide-react";
+import { ArrowDownRight } from "lucide-react";
 import { TRACKS, type TrackId } from "@/lib/tracks";
 import { MagneticButton } from "./MagneticButton";
 
@@ -189,19 +189,19 @@ export function HeroSection({
         {/* CTAs */}
         <div className="mt-10 flex flex-wrap items-center gap-4">
           <MagneticButton
-            onClick={() => scrollTo("showreel")}
-            cursorLabel="PLAY"
-            className="gap-2.5 bg-[#F2EFE8] px-6 py-3.5 font-mono-tc text-xs font-semibold tracking-[0.2em] text-[#0A0A0B] uppercase hover:bg-[#C8FF3D]"
-          >
-            <Play className="h-3.5 w-3.5 fill-current" />
-            Watch reel
-          </MagneticButton>
-          <MagneticButton
             onClick={() => scrollTo("work")}
             cursorLabel="VIEW"
-            className="gap-2.5 border border-white/25 bg-[#0A0A0B]/60 px-6 py-3.5 font-mono-tc text-xs font-semibold tracking-[0.2em] text-[#F2EFE8] uppercase backdrop-blur-sm hover:border-[#F2EFE8]"
+            className="gap-2.5 bg-[#F2EFE8] px-6 py-3.5 font-mono-tc text-xs font-semibold tracking-[0.2em] text-[#0A0A0B] uppercase hover:bg-[#C8FF3D]"
           >
             See work
+            <ArrowDownRight className="h-3.5 w-3.5" />
+          </MagneticButton>
+          <MagneticButton
+            onClick={() => scrollTo("tracks")}
+            cursorLabel="PAN"
+            className="gap-2.5 border border-white/25 bg-[#0A0A0B]/60 px-6 py-3.5 font-mono-tc text-xs font-semibold tracking-[0.2em] text-[#F2EFE8] uppercase backdrop-blur-sm hover:border-[#F2EFE8]"
+          >
+            Explore tracks
             <ArrowDownRight className="h-3.5 w-3.5" />
           </MagneticButton>
         </div>

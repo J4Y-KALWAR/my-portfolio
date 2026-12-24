@@ -1,14 +1,11 @@
 {
-  "title": "Sample Design Project (Placeholder)",
+  "title": "Sample Design Project",
   "track": "design",
-  "thumbnail": "",
-  "description": "Placeholder entry for a brand identity, logo system, or campaign design kit. Replace thumbnail and gallery images in /keystatic.",
+  "thumbnail": "/images/projects/sample-design-project/thumbnail.png",
   "role": "Graphic Designer",
-  "result": "[Add verified outcome here]",
-  "liveUrl": "",
-  "githubUrl": "",
-  "videoUrl": "",
-  "gallery": [],
+  "gallery": [
+    "/images/projects/gallery/sample-design-project/gallery/0.png"
+  ],
   "featured": true,
   "year": "2026",
   "clientLabel": "Placeholder"

@@ -6,7 +6,6 @@ import type { TrackId } from "@/lib/tracks";
 import { SmoothScrollProvider } from "./SmoothScrollProvider";
 import { Preloader } from "./Preloader";
 import { HeroSection } from "./HeroSection";
-import { ShowreelSection } from "./ShowreelSection";
 import { AboutSection } from "./AboutSection";
 import { TracksSection } from "./TracksSection";
 import { WorkSection } from "./WorkSection";
@@ -38,7 +37,6 @@ export function PortfolioShell({ site, projects }: PortfolioShellProps) {
           onSelectTrack={setActiveTrack}
           ready={introDone}
         />
-        <ShowreelSection showreelUrl={site.showreelUrl} />
         <AboutSection
           name={site.name}
           city={site.city}

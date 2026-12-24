@@ -2,12 +2,11 @@
   "name": "AJAY GUPTA",
   "city": "KATHMANDU",
   "email": "g870jay@gamil.com",
-  "whatsapp": "9800000011",
+  "whatsapp": "9821872653",
   "tagline": "I build. I cut. I design. I grow.",
-  "aboutPhoto": "",
+  "aboutPhoto": "/images/about/aboutPhoto.jpg",
   "aboutStatement": "I treat every brand like a timeline — code, motion, identity, and growth cut to the same rhythm so nothing feels stitched together.",
-  "aboutBio": "Full stack developer, video editor, graphic designer, and marketer based in Kathmandu. Replace this short bio in /keystatic whenever you're ready.",
-  "showreelUrl": "",
+  "aboutBio": "Full stack developer, video editor, graphic designer, and marketer based in Kathmandu. ",
   "tools": [
     "Next.js",
     "TypeScript",
@@ -26,6 +25,11 @@
     "Meta Ads",
     "GA4"
   ],
-  "socials": [],
+  "socials": [
+    {
+      "label": "Website ",
+      "url": "https://nextivity.dev"
+    }
+  ],
   "testimonials": []
 }
